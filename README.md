@@ -292,11 +292,11 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].short_name` | string |  |
 | `results[].employer_id` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Glassdoor Job Info API
 
@@ -406,7 +406,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `url` | string |  |
 | `title` | string |  |
 | `domain` | string |  |
-| `salary` | object |  |
+| `salary` | null |  |
 | `company` | string |  |
 | `location` | string |  |
 | `logo_url` | string |  |
@@ -540,7 +540,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].age` | string |  |
 | `results[].url` | string |  |
 | `results[].title` | string |  |
-| `results[].salary` | object |  |
+| `results[].salary` | null |  |
 | `results[].company` | string |  |
 | `results[].summary` | string |  |
 | `results[].location` | string |  |
@@ -550,8 +550,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Code examples in other languages
 
