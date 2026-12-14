@@ -61,7 +61,7 @@ Get one Glassdoor company profile by URL or employer id (2 credits).
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Company URL or employer id.\n\n**Example:**\n\n 1692882 |
+| `query` | string | ✅ | Company URL or employer id. |
 | `domain` | string | — | Glassdoor TLD when query is not a full URL. |
 
 ### Python example
@@ -183,7 +183,7 @@ Search Glassdoor employers by keyword across country sites (2 credits).
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Employer keyword, or a full Glassdoor autocomplete URL.\n\n**Example:**\n\n airbus |
+| `query` | string | ✅ | Employer keyword, or a full Glassdoor autocomplete URL. |
 | `domain` | string | — | Glassdoor TLD (`fr`, `com`, `co.uk`, …). |
 
 ### Python example
@@ -308,7 +308,7 @@ Get one Glassdoor job listing by URL or jl id.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Job listing URL or jl id.\n\n**Example:**\n\n 1010283388161 |
+| `query` | string | ✅ | Job listing URL or jl id. |
 | `domain` | string | — | Glassdoor TLD when query is not a full URL. |
 
 ### Python example
