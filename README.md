@@ -8,19 +8,19 @@
 
 The **Piloterr Glassdoor Scraper API** lets you extract public data from Glassdoor as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Glassdoor Company Info API** — Get one Glassdoor company profile by URL or employer id (2 credits).
-- **Glassdoor Company Search API** — Search Glassdoor employers by keyword across country sites (2 credits).
+- **Glassdoor Company Info API** — Get one Glassdoor company profile by URL or employer id (200 credits).
+- **Glassdoor Company Search API** — Search Glassdoor employers by keyword across country sites (200 credits).
 - **Glassdoor Job Info API** — Get one Glassdoor job listing by URL or jl id.
-- **Glassdoor Job Search API** — Search Glassdoor jobs by keyword or SEO URL, with domain and filters (2 credits).
+- **Glassdoor Job Search API** — Search Glassdoor jobs by keyword or SEO URL, with domain and filters (200 credits).
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Glassdoor Company Info API](#glassdoor-company-info-api) | `/v2/glassdoor/company/info` | 2 | Get one Glassdoor company profile by URL or employer id (2 credits). |
-| [Glassdoor Company Search API](#glassdoor-company-search-api) | `/v2/glassdoor/company/search` | 2 | Search Glassdoor employers by keyword across country sites (2 credits). |
-| [Glassdoor Job Info API](#glassdoor-job-info-api) | `/v2/glassdoor/job/info` | 3 | Get one Glassdoor job listing by URL or jl id. |
-| [Glassdoor Job Search API](#glassdoor-job-search-api) | `/v2/glassdoor/job/search` | 2 | Search Glassdoor jobs by keyword or SEO URL, with domain and filters (2 credits). |
+| [Glassdoor Company Info API](#glassdoor-company-info-api) | `/v2/glassdoor/company/info` | 200 | Get one Glassdoor company profile by URL or employer id (200 credits). |
+| [Glassdoor Company Search API](#glassdoor-company-search-api) | `/v2/glassdoor/company/search` | 200 | Search Glassdoor employers by keyword across country sites (200 credits). |
+| [Glassdoor Job Info API](#glassdoor-job-info-api) | `/v2/glassdoor/job/info` | 300 | Get one Glassdoor job listing by URL or jl id. |
+| [Glassdoor Job Search API](#glassdoor-job-search-api) | `/v2/glassdoor/job/search` | 200 | Search Glassdoor jobs by keyword or SEO URL, with domain and filters (200 credits). |
 
 ## Table of contents
 
@@ -53,9 +53,9 @@ pip install requests        # Python
 
 ## Glassdoor Company Info API
 
-Get one Glassdoor company profile by URL or employer id (2 credits).
+Get one Glassdoor company profile by URL or employer id (200 credits).
 
-`GET | POST https://api.piloterr.com/v2/glassdoor/company/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/glassdoor/company/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -175,9 +175,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Glassdoor Company Search API
 
-Search Glassdoor employers by keyword across country sites (2 credits).
+Search Glassdoor employers by keyword across country sites (200 credits).
 
-`GET | POST https://api.piloterr.com/v2/glassdoor/company/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/glassdoor/company/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -302,7 +302,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Get one Glassdoor job listing by URL or jl id.
 
-`GET | POST https://api.piloterr.com/v2/glassdoor/job/info` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/glassdoor/job/info` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -418,9 +418,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Glassdoor Job Search API
 
-Search Glassdoor jobs by keyword or SEO URL, with domain and filters (2 credits).
+Search Glassdoor jobs by keyword or SEO URL, with domain and filters (200 credits).
 
-`GET | POST https://api.piloterr.com/v2/glassdoor/job/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/glassdoor/job/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -595,7 +595,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/glassdoor/company/info` **2**, `/v2/glassdoor/company/search` **2**, `/v2/glassdoor/job/info` **3**, `/v2/glassdoor/job/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/glassdoor/company/info` **200**, `/v2/glassdoor/company/search` **200**, `/v2/glassdoor/job/info` **300**, `/v2/glassdoor/job/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Glassdoor API return?
 
